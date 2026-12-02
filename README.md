@@ -1,11 +1,18 @@
 # Arista Wu
 
 - 🎓 B.S. in Computer Science
-- 🔧 I enjoy building and testing software, automating repetitive work, and troubleshooting technical issues
+- 🔧 I enjoy troubleshooting technical issues, automating repetitive work, and building practical tools
 - 🧠 Detail-oriented · Careful · Collaborative
 - 🚀 Focused on reliable, consistent work while continuously exploring new technologies
 
 ## Featured Projects
+
+### [Equipment SPC Monitor](https://github.com/codingarista/equipment-spc-monitor)
+**設備資料 SPC 監控工具** `Python` `SPC` `Manufacturing`
+
+Monitors equipment sensor data with SPC rules, detects drifts and shifts before they exceed control limits, and maps each violation to an action plan (OCAP).
+
+以 SPC 規則監控設備感測資料，在超出管制界限前提早發現漂移與偏移，並對應異常處置計畫（OCAP）。
 
 ### [Test Log Analyzer](https://github.com/codingarista/test-log-analyzer)
 **測試 log 異常分析工具** `Python` `pytest` `Log Analysis`
@@ -38,19 +45,23 @@ Data cleaning, feature engineering, and exploratory analysis of Netflix titles a
 ## Skills
 
 - **Languages:** Python, SQL
-- **Tools:** Linux, Git, GitHub, pytest
+- **Testing & Validation:** Test Automation, Hardware Validation, SoC Functional / Stability Testing, Troubleshooting, Log Analysis
+- **Tools:** Git, GitHub, pytest, Power BI
 
-## Languages
+## Spoken Languages
 
 - Chinese (Native)
 - Japanese (JLPT N2)
 
 ## プロフィール
 
-理学部情報科学科卒業。ソフトウェアの開発・テスト、繰り返し作業の自動化、技術的な問題の切り分けに取り組んでいます。
+理学部情報科学科卒業。テストエンジニアとして、チップの機能検証と異常解析を担当していました。
+
+興味のある分野：日本語、AI
 
 **主なプロジェクト**
 
+- **設備データ SPC 監視ツール**（Python）：設備のセンサーデータを SPC のルールで監視し、管理限界を超える前にドリフトやシフトを検出、異常時処置計画（OCAP）と対応づけ
 - **テストログ異常解析ツール**（Python）：ディスプレイのストレステストログを解析し、ルールに基づく異常検出、既知の問題との照合、根拠となる行番号付きのレポート作成を自動化
 - **設備保全申請システム**：設備異常の報告から保全申請・承認までの流れをオンラインで管理
 - **USB デバイス検証ツール**（Python）：USB デバイスの検出、テスト実行、HTML レポート作成を自動化
